@@ -1,0 +1,7 @@
+request_id,category,amount_cents
+REQ-001,equipment,12500
+REQ-002,training,24000
+REQ-003,equipment,80000
+REQ-004,travel,120000
+REQ-005,training,3500
+REQ-001,equipment,12500
